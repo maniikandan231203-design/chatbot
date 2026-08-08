@@ -1,0 +1,679 @@
+AUTOMAITEE DIGITAL — HR POLICY
+RAG Reference Document | Version 1.0 | Effective: June 2026
+document_type: hr_policy
+
+METADATA
+owner: Kesavaram Sundararaj (Founder)
+review_cycle: every_6_months
+language: English
+jurisdiction_india: Tamil Nadu Shops and Commercial Establishments Act
+jurisdiction_uk: UK Employment Rights Act 1996
+last_updated: June 2026
+
+SECTION 1 — COMPANY OVERVIEW AND POLICY SCOPE
+
+1.0 ABOUT THIS DOCUMENT
+clause: 1.0.1 | This document is the official Human Resources Policy of Automaitee Digital governing all individuals who work with or for the company.
+clause: 1.0.2 | This policy is a living document reviewed and updated as the company grows. Every update is logged in the Version History.
+clause: 1.0.3 | When this policy is silent, applicable law governs — Tamil Nadu Shops and Establishments Act for India-based members, UK Employment Law for UK-based members.
+
+1.1 COMPANY IDENTITY
+clause: 1.1.1 | Company name: Automaitee Digital
+clause: 1.1.2 | Registration: Registered in India as MSME. UK registration in progress.
+clause: 1.1.3 | Primary operating office: Rajapalayam, Tamil Nadu, India.
+clause: 1.1.4 | Founder and Director: Kesavaram Sundararaj, based in London, United Kingdom.
+clause: 1.1.5 | Business description: Automaitee Digital is an AI-powered marketing and management automation company providing managed services, workflow automation, and digital solutions to small and owner-led businesses. Currently serving London UK and Tamil Nadu India with planned global expansion.
+clause: 1.1.6 | Sister venture: Kondamaal Talent Pool operates under Automaitee Digital umbrella. Individuals joining through Kondamaal pipeline are fully covered by this policy from day one.
+
+1.2 SCOPE — WHO THIS POLICY APPLIES TO
+clause: 1.2.1 | Applies to: full-time employees, interns (paid or unpaid), part-time members, remote workers, future hires India and UK, Kondamaal-placed individuals.
+clause: 1.2.2 | Where a section applies differently to a specific role it is explicitly stated. If not specified it applies to everyone in 1.2.1.
+clause: 1.2.3 | Applies regardless of location — office, home, or any other location.
+
+1.3 ROLES REFERENCE TABLE
+clause: 1.3.1 | Founder: Kesavaram Sundararaj — company owner and director
+clause: 1.3.2 | Full-time Staff: permanently employed salaried team members (Sakthivel, Muthu Kumar)
+clause: 1.3.3 | Team Lead: full-time staff with team management responsibility (Sakthivel Team A, Muthu Kumar Team B)
+clause: 1.3.4 | Intern: student or graduate on defined internship programme
+clause: 1.3.5 | Kondamaal Intern: intern placed through Kondamaal Talent Pool pipeline
+clause: 1.3.6 | Future UK Staff: UK-based management or operational roles (to be defined on hire)
+
+1.4 GOVERNING LAW
+clause: 1.4.1 | India-based: Tamil Nadu Shops and Commercial Establishments Act, Maternity Benefit Act 1961 (amended 2017), Factories Act 1948.
+clause: 1.4.2 | UK-based: UK Employment Rights Act 1996, Equality Act 2010, Working Time Regulations 1998.
+clause: 1.4.3 | In conflict between policy and law, law takes precedence.
+
+1.5 POLICY OWNERSHIP AND UPDATES
+clause: 1.5.1 | Policy owned by the Founder.
+clause: 1.5.2 | Team leads may propose amendments in writing to the Founder.
+clause: 1.5.3 | Founder reviews proposed amendments within 14 days.
+clause: 1.5.4 | All approved changes documented in Version History before taking effect.
+clause: 1.5.5 | Updated policy distributed to all team members within 7 days of any change.
+
+1.6 GLOSSARY — SECTION 1
+Company: Automaitee Digital
+Founder: Kesavaram Sundararaj, owner and director
+Team Member: any individual covered by clause 1.2.1
+Kondamaal Pipeline: pathway through which Kondamaal places students at Automaitee Digital
+Living Document: designed to be updated regularly
+Version History: log at the end recording all changes
+
+SECTION 2 — WORKING HOURS, ATTENDANCE, AND REMOTE WORK
+
+2.0 OVERVIEW
+clause: 2.0.1 | Automaitee Digital operates across two time zones. India office: IST (UTC+5:30). Founder: London GMT/BST.
+clause: 2.0.2 | Official working hours defined below. Project requirements may extend these hours.
+
+2.1 WORKING HOURS
+clause: 2.1.1 | Official hours: 9:00 AM to 6:00 PM IST, Monday to Friday. Weekend work is not a default requirement.
+clause: 2.1.2 | Where a project requires weekend availability, team lead notifies affected members with minimum 48 hours notice.
+clause: 2.1.3 | Work beyond 9:00 PM IST requires prior approval from team lead or founder.
+clause: 2.1.4 | Approved overtime for full-time staff compensated as CTO at 1:1 ratio. Must be used within 30 days. Cannot carry forward or encash.
+clause: 2.1.5 | Interns not eligible for CTO.
+clause: 2.1.6 | Founder's hours not bound by the above schedule.
+
+2.2 INTERN WORKING HOURS
+clause: 2.2.1 | Term time: minimum 3 hours per day weekday evenings after university.
+clause: 2.2.2 | University holidays: full office hours per clause 2.1.1.
+clause: 2.2.3 | Interns must notify team lead by 6:00 PM previous day if unable to attend a full day. For evening sessions, notify by 10:00 AM same day.
+clause: 2.2.4 | Consistent failure to meet 3-hour minimum without valid reason reviewed under disciplinary process Section 8.
+
+2.3 ATTENDANCE TRACKING
+clause: 2.3.1 | All team members log in to company network or system on arrival. This login is the official start-of-day record.
+clause: 2.3.2 | Admin dashboard records each login with timestamp, user ID, and location flag (office or remote).
+clause: 2.3.3 | HR AI performs daily attendance check at 9:30 AM IST. No login by 9:30 without leave request or remote work request flags the absence for team lead review.
+clause: 2.3.4 | Late arrivals beyond 9:30 AM must be acknowledged with a reason. Three unacknowledged late arrivals in a calendar month triggers team lead review.
+clause: 2.3.5 | Attendance records accessible to relevant team lead and founder. Individuals see own records only.
+
+2.4 REMOTE WORK
+clause: 2.4.1 | Remote work not a default entitlement. Requires prior approval from team lead via admin dashboard.
+clause: 2.4.2 | Full-time staff may request remote work for specific days. Team lead approval at discretion.
+clause: 2.4.3 | Interns office-based by default. Remote only in exceptional circumstances.
+clause: 2.4.4 | Remote workers must log in to company system by 9:30 AM IST.
+clause: 2.4.5 | HR AI sends daily check-in prompt at 9:00 AM IST to remote workers requesting confirmation and 3-bullet day plan.
+clause: 2.4.6 | No check-in response by 10:00 AM on remote day flags absence to team lead automatically.
+clause: 2.4.7 | Remote work approval history and check-in logs retained 12 months.
+
+2.5 ATTENDANCE SUMMARY TABLE
+On-time office arrival: login to office network → system records timestamp marks present
+Late office arrival: login + submit reason → system flags if no reason submitted
+Planned remote work: submit request day before → system sends check-in at 9:00 AM
+Unplanned absence: notify team lead by 10:00 AM → system flags if no login by 9:30 AM
+Sick day: submit sick leave request → system records against sick leave balance
+University hours (interns): login for minimum 3 hours per evening → system tracks duration
+
+2.6 OVERTIME AND CTO
+clause: 2.6.1 | Overtime recognised only when approved in advance via admin dashboard.
+clause: 2.6.2 | CTO for full-time staff only at 1:1 rate.
+clause: 2.6.3 | CTO applied through dashboard and approved by team lead. Must be used within 30 days.
+clause: 2.6.4 | Unused CTO forfeited at expiry. Cannot carry forward or encash.
+clause: 2.6.5 | Interns have no overtime or CTO entitlement.
+
+2.7 PUBLIC HOLIDAYS
+clause: 2.7.1 | Fixed holidays: Pongal (14 Jan), Republic Day (26 Jan), Independence Day (15 Aug), Diwali (per calendar), Christmas (25 Dec).
+clause: 2.7.2 | Founder announces up to 5 flexible holidays per year with minimum 14 days notice.
+clause: 2.7.3 | Flexible holiday announcements made through admin dashboard.
+clause: 2.7.4 | Working on a fixed public holiday entitles team member to compensatory day off within 14 days.
+clause: 2.7.5 | UK bank holidays apply to Founder only.
+
+2.8 GLOSSARY — SECTION 2
+IST: Indian Standard Time UTC+5:30
+CTO: Compensatory Time Off earned in exchange for approved overtime
+Remote Work: working from a location other than Rajapalayam office with prior approval
+HR AI System: local AI model (Ollama) connected to admin dashboard
+Location Flag: system tag on attendance record indicating office or remote
+Flagged Absence: attendance record marked for team lead review
+
+SECTION 3 — LEAVE AND TIME OFF
+
+3.0 OVERVIEW
+clause: 3.0.1 | Leave entitlements meet or exceed statutory requirements.
+clause: 3.0.2 | All leave requests submitted through admin dashboard. Verbal requests not official until logged.
+clause: 3.0.3 | Leave entitlements calculated on calendar year basis (1 January to 31 December).
+clause: 3.0.4 | Leave balances visible to individual and team lead in admin dashboard at all times.
+
+3.1 ANNUAL LEAVE — FULL-TIME STAFF
+clause: 3.1.1 | 12 days paid annual leave per calendar year.
+clause: 3.1.2 | Accrues at 1 day per month from first month of employment.
+clause: 3.1.3 | During probation (first 6 months) accrued leave cannot be taken without founder approval.
+clause: 3.1.4 | Minimum notice: 5 working days for single days, 14 days for 3 or more consecutive days.
+clause: 3.1.5 | Approval at team lead discretion. Rejection reason must be provided within 3 working days.
+clause: 3.1.6 | Maximum 5 unused days carried forward to following calendar year.
+clause: 3.1.7 | Carried forward leave must be used by 31 March of following year. Forfeited after that date.
+clause: 3.1.8 | Annual leave cannot be encashed except on termination where accrued unused leave is paid at daily salary rate.
+
+3.2 ANNUAL LEAVE — INTERNS
+clause: 3.2.1 | Interns on unpaid internships have no paid annual leave entitlement.
+clause: 3.2.2 | Interns may take unpaid absence with prior notification per clause 2.2.3.
+clause: 3.2.3 | Excessive unpaid absence affecting project delivery reviewed under performance review Section 6.
+clause: 3.2.4 | Interns not required to apply for leave during official university examination periods with 7 days notice to team lead.
+
+3.3 SICK LEAVE — FULL-TIME STAFF
+clause: 3.3.1 | 12 days paid sick leave per calendar year.
+clause: 3.3.2 | Accrues at 1 day per month from first month.
+clause: 3.3.3 | Sick leave does not carry forward. Unused leave forfeited at year end. Cannot be encashed.
+clause: 3.3.4 | 1 to 2 consecutive sick days: notify team lead via dashboard before 9:30 AM. No medical certificate required.
+clause: 3.3.5 | 3 or more consecutive sick days: medical certificate required within 5 working days of returning.
+clause: 3.3.6 | Sick leave exceeding 10 days in calendar year: founder notified and supportive check-in arranged. Not disciplinary.
+clause: 3.3.7 | Sick leave during probation recorded but does not affect probation outcome unless pattern identified.
+
+3.4 SICK LEAVE — INTERNS
+clause: 3.4.1 | Interns have no paid sick leave entitlement.
+clause: 3.4.2 | Interns who are unwell notify team lead per clause 2.2.3.
+clause: 3.4.3 | Sick absence recorded as unpaid absence.
+
+3.5 MATERNITY LEAVE
+clause: 3.5.1 | Complies fully with Maternity Benefit Act 1961 (amended 2017).
+clause: 3.5.2 | Eligible female employees entitled to 26 weeks paid maternity leave. First 8 weeks may be taken before expected delivery date.
+clause: 3.5.3 | Eligibility requires minimum 80 days work in preceding 12 months.
+clause: 3.5.4 | Maternity pay funded through ESI scheme where applicable.
+clause: 3.5.5 | Until ESI registration in place founder will make best-effort arrangements. Discussed directly with individual as early as possible.
+clause: 3.5.6 | Additional 2 weeks unpaid maternity leave may be requested.
+clause: 3.5.7 | Role held during maternity leave. Return to same role guaranteed.
+
+3.6 PATERNITY LEAVE
+clause: 3.6.1 | No statutory private sector paternity leave in India. Automaitee grants 5 working days paid paternity leave voluntarily.
+clause: 3.6.2 | Must be taken within 30 days of child's birth or adoption.
+clause: 3.6.3 | Request submitted through admin dashboard as soon as reasonably possible.
+
+3.7 BEREAVEMENT LEAVE
+clause: 3.7.1 | 3 days paid bereavement leave for immediate family (spouse, parent, sibling, child).
+clause: 3.7.2 | 1 day paid bereavement leave for extended family (grandparent, aunt, uncle, first cousin).
+clause: 3.7.3 | Additional unpaid bereavement leave at founder's discretion.
+clause: 3.7.4 | Interns may take unpaid bereavement absence with notification as soon as reasonably possible.
+
+3.8 EXAMINATION LEAVE — INTERNS
+clause: 3.8.1 | Interns not required to attend during official university examination periods.
+clause: 3.8.2 | Examination timetable submitted to team lead at least 7 days before period begins.
+clause: 3.8.3 | Examination leave unpaid. Does not affect standing or evaluation.
+
+3.9 LEAVE SUMMARY TABLE
+Annual leave full-time: 12 days/year | Paid | Carry forward 5 days max
+Sick leave full-time: 12 days/year | Paid | No carry forward
+Maternity leave: 26 weeks (statutory) | Paid via ESI | Not applicable
+Paternity leave: 5 days | Paid | No carry forward
+Bereavement immediate: 3 days | Paid | No carry forward
+Bereavement extended: 1 day | Paid | No carry forward
+Examination leave interns: per timetable | Unpaid | Not applicable
+CTO: per clause 2.6 | Paid | 30 days only
+
+3.10 GLOSSARY — SECTION 3
+Calendar Year: 1 January to 31 December
+Accrual: leave earned progressively at 1 day per month
+Carry Forward: unused leave days moved to next calendar year
+Encash: convert unused leave to cash payment
+ESI: Employee State Insurance
+Bereavement Leave: paid leave on death of family member
+Examination Leave: unpaid absence during university examinations
+CTO: Compensatory Time Off per Section 2.6
+
+SECTION 4 — COMPENSATION AND PAYROLL
+
+4.0 OVERVIEW
+clause: 4.0.1 | Committed to fair transparent timely compensation.
+clause: 4.0.2 | All compensation details are confidential. Discussing salary with other team members is a disciplinary matter.
+clause: 4.0.3 | Compensation reviewed under Section 6 performance review process.
+clause: 4.0.4 | India-based: INR. UK-based: GBP.
+
+4.1 FULL-TIME STAFF COMPENSATION
+clause: 4.1.1 | Full-time staff receive fixed monthly salary per individual employment agreement.
+clause: 4.1.2 | Current base salary: ₹12,000 per month. Subject to performance-based revision.
+clause: 4.1.3 | Salary paid on 1st of every month. If 1st is holiday or weekend, paid next working day.
+clause: 4.1.4 | Paid directly to registered bank account via bank transfer.
+clause: 4.1.5 | Payslip auto-generated by admin dashboard on 1st and delivered to employee email and dashboard.
+clause: 4.1.6 | Payslip breakdown: basic salary, performance bonus (if applicable), deductions, net payable.
+
+4.2 INTERN STIPEND
+clause: 4.2.1 | Internships are unpaid. No base stipend guaranteed.
+clause: 4.2.2 | Performance-based stipend up to ₹1,000 per month may be awarded.
+clause: 4.2.3 | Stipend is not a salary. Does not create employment relationship.
+clause: 4.2.4 | Stipend payments made on 1st of following month alongside payroll.
+clause: 4.2.5 | Payment confirmation through admin dashboard. No formal payslip.
+clause: 4.2.6 | Interns not awarded stipend notified by team lead with written feedback by 25th of month.
+
+4.3 INTERN STIPEND EVALUATION
+clause: 4.3.1 | Three-tier evaluation monthly.
+Tier 1 Team Lead (40%): task completion, work quality, communication, attitude — each 1 to 5 score.
+Tier 2 Founder (30%): modifier of +1, 0, or -1 applied.
+Tier 3 Objective Metrics (30%): attendance %, tasks complete, tasks overdue.
+clause: 4.3.2 | Stipend thresholds: 85%+ = ₹1,000 | 70-84% = ₹500 | 50-69% = ₹250 | Below 50% = no stipend.
+clause: 4.3.3 | Combined score recorded in admin dashboard by 20th of each month.
+clause: 4.3.4 | Interns can view own score. Cannot view others.
+
+4.4 SALARY REVISION — FULL-TIME STAFF
+clause: 4.4.1 | Salary revisions not tied to fixed annual cycle. Based on performance company revenue and business growth.
+clause: 4.4.2 | Initiated by team lead recommendation or founder directly.
+clause: 4.4.3 | All salary revisions require founder approval.
+clause: 4.4.4 | New salary takes effect from 1st of following month. Not backdated.
+clause: 4.4.5 | Employee informed in writing through dashboard before effective date.
+clause: 4.4.6 | Salary revision history accessible to founder and individual employee only.
+
+4.5 INTERN TO FULL-TIME CONVERSION
+clause: 4.5.1 | Consistently strong performers eligible for full-time paid role consideration.
+clause: 4.5.2 | Conversion not automatic or guaranteed. Subject to formal evaluation and business need.
+clause: 4.5.3 | Process: team lead written recommendation → founder reviews → 30-minute conversion interview → decision within 7 days.
+clause: 4.5.4 | If approved: full employment agreement issued with 6-month probation. Internship does not count toward probation.
+clause: 4.5.5 | If not approved: written feedback within 7 days.
+
+4.6 EXPENSES AND REIMBURSEMENTS
+clause: 4.6.1 | Business expenses reimbursable with prior approval.
+clause: 4.6.2 | Submitted through admin dashboard within 14 days with receipt attached.
+clause: 4.6.3 | Approved expenses reimbursed on next payroll date.
+clause: 4.6.4 | Pre-approved categories: travel to client site ₹500 | printing/stationery ₹500 | internet data on approved remote day ₹200.
+clause: 4.6.5 | Expenses above ₹500 or outside pre-approved categories require written founder approval before incurring.
+clause: 4.6.6 | Interns: pre-approved category up to ₹200 per occurrence. Above requires team lead approval.
+
+4.7 GLOSSARY — SECTION 4
+Base Salary: fixed monthly compensation before bonuses or deductions
+Net Payable: final amount paid after all deductions and additions
+Stipend: discretionary monthly performance award for interns — not a salary
+ESI: Employee State Insurance
+CTO: Compensatory Time Off per Section 2.6
+Conversion: process of transitioning intern to full-time paid employee
+Pre-approved Category: expense types not requiring prior authorisation within defined limits
+Payroll Date: 1st of each month or next working day if 1st is holiday
+
+SECTION 5 — CODE OF CONDUCT AND ACCEPTABLE USE
+
+5.1 PROFESSIONAL CONDUCT
+clause: 5.1.1 | All team members treat colleagues clients partners and all persons professionally and respectfully regardless of role seniority background or opinion.
+clause: 5.1.2 | Harassment bullying discrimination or intimidation of any kind strictly prohibited and constitutes gross misconduct.
+clause: 5.1.3 | Must not engage in behaviour that brings company into disrepute or damages client relationships.
+clause: 5.1.4 | Disagreements raised through grievance process Section 8.
+clause: 5.1.5 | Expected to arrive on time, be prepared, communicate proactively when blocked delayed or need support.
+
+5.2 CLIENT INTERACTION RULES
+clause: 5.2.1 | Interaction rights by role:
+Founder: full interaction all clients all channels
+Team Lead: full interaction assigned clients all channels with founder awareness
+Full-time Staff: permitted on assigned tasks under team lead supervision
+Intern: no direct client interaction without explicit team lead approval for that specific interaction
+Kondamaal Intern: same as intern
+clause: 5.2.2 | No commitments promises or scope changes to client without founder or team lead approval.
+clause: 5.2.3 | Client communication professional clear and timely.
+clause: 5.2.4 | Client complaints received by any team member escalated to team lead within 1 hour.
+clause: 5.2.5 | Must not share client information workflow details credentials or data with anyone outside the company.
+
+5.3 CONFIDENTIALITY
+clause: 5.3.1 | All information relating to clients workflows prompts pricing strategy and technical systems is strictly confidential.
+clause: 5.3.2 | Confidential categories: client data | workflow IP | prompt library | pricing and commercial terms | business strategy | technical infrastructure | HR and payroll data.
+clause: 5.3.3 | Confidentiality obligations apply during and after employment with no time limit for client data and technical IP.
+clause: 5.3.4 | Awareness of confidentiality breach must be reported to founder immediately.
+clause: 5.3.5 | All team members sign confidentiality agreement as part of employment or internship agreement.
+
+5.4 INTELLECTUAL PROPERTY
+clause: 5.4.1 | All work produced during employment or internship belongs exclusively to Automaitee Digital including: n8n workflows | AI prompts | website code | automation scripts | reports | documentation | training materials.
+clause: 5.4.2 | Personal projects in marketing automation AI workflow automation or any related field are prohibited during employment or internship.
+clause: 5.4.3 | Work created on company time using company tools or using knowledge developed at Automaitee is company property.
+clause: 5.4.4 | On leaving: all work products files credentials and data returned or deleted from personal devices within 5 working days. Confirmation of deletion in writing.
+
+5.5 MOONLIGHTING AND CONFLICTS OF INTEREST
+clause: 5.5.1 | Working for another employer client or business simultaneously is prohibited for all team members including interns.
+clause: 5.5.2 | Includes paid employment freelance contract work or any commercial activity that uses skills from Automaitee serves a related industry competes with Automaitee or reduces capacity.
+clause: 5.5.3 | Kondamaal-placed freelancers are exempt if placement is arranged formally through Kondamaal process and approved by founder.
+clause: 5.5.4 | Potential conflict of interest must be disclosed to founder immediately in writing. Undisclosed conflicts are gross misconduct.
+
+5.6 SOCIAL MEDIA POLICY
+clause: 5.6.1 | Team members encouraged to build personal professional presence on LinkedIn within standards of this section.
+clause: 5.6.2 | Posts about general work at Automaitee including role skills and culture do not require prior approval.
+clause: 5.6.3 | Require written founder approval: mentions client by name | references specific project result | shares workflow details | press release or official announcement | could be interpreted as official company position.
+clause: 5.6.4 | Must not post anything defamatory discriminatory misleading or bringing company into disrepute.
+clause: 5.6.5 | If unsure whether post requires approval — seek approval before posting. Not after.
+clause: 5.6.6 | Serious breach such as sharing confidential client information publicly constitutes gross misconduct.
+
+5.7 TOOL AND DEVICE USAGE
+clause: 5.7.1 | Company tools for company work only. Personal use prohibited. Includes: n8n | Claude API | OpenAI API | Google Workspace | admin dashboard | Bitwarden | client accounts.
+clause: 5.7.2 | Interns BYOL (Bring Your Own Laptop). Company data stored only in approved cloud systems. Not locally on personal device.
+clause: 5.7.3 | Full-time staff provided company equipment. Not for personal use.
+clause: 5.7.4 | Credentials API keys and passwords never stored in personal email notes apps or messaging apps. Only in company Bitwarden.
+clause: 5.7.5 | Lost or stolen personal device used for company work: notify founder immediately.
+clause: 5.7.6 | Unauthorised software on company equipment prohibited. Tool requests go through team lead and founder approval.
+
+5.8 DATA SECURITY AND PRIVACY
+clause: 5.8.1 | Personal data handled with care and in accordance with applicable data protection law.
+clause: 5.8.2 | Client customer data accessed only for specific purpose of assigned work.
+clause: 5.8.3 | Screen locked when leaving workstation even briefly.
+clause: 5.8.4 | Client credentials accessed only through Bitwarden. Never written down stored in plain text or shared via messaging apps.
+clause: 5.8.5 | Suspected data breach security incident or unauthorised access reported to founder immediately.
+
+5.9 CONDUCT QUICK REFERENCE TABLE
+General LinkedIn post about role: PERMITTED
+LinkedIn post mentioning client: REQUIRES founder approval
+Sharing workflow details publicly: PROHIBITED
+Freelance work in unrelated field: PROHIBITED
+Kondamaal freelance placement: REQUIRES founder approval
+Using Claude API for personal project: PROHIBITED
+Storing credentials in WhatsApp: PROHIBITED
+Direct client interaction (intern): REQUIRES team lead approval per interaction
+Reporting confidentiality breach: REQUIRED
+Personal projects in automation/AI: PROHIBITED
+
+5.10 GLOSSARY — SECTION 5
+Gross Misconduct: serious breach that may result in immediate termination without notice
+Confidential Information: any information listed in clause 5.3.2
+Intellectual Property: all work products created during employment or internship per clause 5.4.1
+BYOL: Bring Your Own Laptop — intern device policy
+Moonlighting: working for another employer or commercially while at Automaitee
+Conflict of Interest: situation where personal interest could influence professional decisions
+Kondamaal Freelance Pathway: formal process placing trained individuals with client businesses
+Bitwarden: company password manager for all credentials
+
+SECTION 6 — PERFORMANCE REVIEWS AND CAREER DEVELOPMENT
+
+6.1 REVIEW CYCLE — FULL-TIME STAFF
+clause: 6.1.1 | Monthly structured 30-minute review between team member and team lead.
+clause: 6.1.2 | Review covers: task delivery | client impact | team contribution | learning and growth | attendance and conduct | 3 goals for next month.
+clause: 6.1.3 | Team lead submits monthly review summary to dashboard within 3 working days. Team member can view and acknowledge.
+clause: 6.1.4 | If team member disagrees they may submit written response within 5 working days. Attached to review record and reviewed by founder.
+clause: 6.1.5 | Three consecutive below-expectation reviews trigger formal PIP per clause 6.4.
+
+6.2 REVIEW CYCLE — PROBATION
+clause: 6.2.1 | Monthly reviews per clause 6.1 plus formal mid-point review Month 3 and completion review Month 6.
+clause: 6.2.2 | Month 3 review: assesses whether on track expectations met and concerns addressed.
+clause: 6.2.3 | Month 6 outcomes: Passed (confirmed permanent salary revision triggered) | Extended (up to 3 additional months) | Failed (terminated 2 weeks notice with reasons in writing).
+clause: 6.2.4 | Outcome communicated in writing within 5 working days of Month 6 review.
+clause: 6.2.5 | During probation no right of appeal against termination. May raise grievance if process unfair.
+
+6.3 REVIEW CYCLE — INTERNS
+clause: 6.3.1 | Monthly stipend evaluation per clause 4.3 also serves as monthly performance review.
+clause: 6.3.2 | Mid-internship review at halfway point.
+clause: 6.3.3 | Mid-internship covers: progress against learning objectives | strengths observed | areas for second half focus | whether on track.
+clause: 6.3.4 | Final review at end of internship determines: conversion recommendation | Kondamaal completion record content | LinkedIn endorsement appropriateness.
+clause: 6.3.5 | Not recommended for conversion receive written feedback and career suggestions within 7 days.
+
+6.4 PERFORMANCE IMPROVEMENT PLAN
+clause: 6.4.1 | PIP initiated after three consecutive below-expectation reviews or serious performance issue at any time.
+clause: 6.4.2 | PIP designed to support not punish.
+clause: 6.4.3 | PIP process:
+Step 1 PIP Meeting: founder and team lead meet with team member. Documented in dashboard.
+Step 2 PIP Document: created within 3 working days. Includes specific areas targets support timeline consequence.
+Step 3 PIP Period: weekly check-ins logged in dashboard.
+Step 4 Outcome: Passed (PIP closed normal cycle resumes) | Extended (up to 4 more weeks) | Not met (termination with notice per Section 9).
+clause: 6.4.4 | PIP record retained permanently. Considered in all future reviews and salary decisions.
+
+6.5 CAREER DEVELOPMENT
+clause: 6.5.1 | Learning-first environment. Continuous skills development expected.
+clause: 6.5.2 | Personal learning log maintained in admin dashboard: tools explored | certifications | R&D contributions | skills applied.
+clause: 6.5.3 | Learning contributions reviewed in monthly review and factor into salary revision decisions.
+clause: 6.5.4 | Company supports: R&D findings shared daily | prompt library access | tool access for approved learning | internal training by team leads.
+clause: 6.5.5 | Interns contributing to R&D knowledge base or prompt library receive note in final review and Kondamaal record.
+clause: 6.5.6 | External courses not currently funded. To be reviewed when company reaches sustainable revenue.
+
+6.6 GOAL SETTING
+clause: 6.6.1 | Three measurable goals set at start of each month during review.
+clause: 6.6.2 | Goal format: What (specific deliverable) | Measure (how completion verified) | Deadline (date by which achieved).
+clause: 6.6.3 | Goals recorded in dashboard visible to team member and team lead.
+clause: 6.6.4 | End of month: each goal marked achieved, partially achieved, or not achieved. Feeds into monthly review score.
+clause: 6.6.5 | Persistent failure without valid reason contributes to performance record and may trigger PIP.
+
+6.7 PERFORMANCE RATING SCALE
+5 Exceptional: consistently exceeds expectations. Proactive high-quality strong team contribution.
+4 Strong: meets all expectations frequently exceeds. Reliable and improving.
+3 Meets expectations: delivers what is required. Consistent but not beyond role.
+2 Below expectations: gaps in quality reliability or contribution. Needs support.
+1 Significantly below: serious performance concerns. PIP consideration required.
+
+6.8 GLOSSARY — SECTION 6
+PIP: Performance Improvement Plan — structured support and improvement programme
+Probation: first 6 months of full-time employment
+Monthly Review: structured 30-minute conversation per clause 6.1.2
+Learning Log: personal record of skills tools and certifications in admin dashboard
+Kondamaal Completion Record: formal record issued at end of internship
+Below Expectation: overall monthly review rating of 2 or below
+Goals: three specific measurable deliverables set monthly per clause 6.6
+
+SECTION 7 — HEALTH, SAFETY, AND WELLBEING
+
+7.1 OFFICE SAFETY
+clause: 7.1.1 | Office maintained to ensure physical safety of all team members at all times.
+clause: 7.1.2 | Safety provisions maintained: first aid kit | emergency exits clearly marked | fire safety (smoke detector tested monthly fire extinguisher inspected annually) | emergency contacts posted visibly | electrical safety.
+clause: 7.1.3 | Every team member shown location of first aid kit emergency exits and emergency contacts on first day.
+clause: 7.1.4 | Team lead conducts basic office safety check on first working day of each month. Logged in admin dashboard.
+clause: 7.1.5 | Safety hazards reported to team lead immediately. Resolved within 48 hours or escalated to founder.
+
+7.2 FIRST AID
+clause: 7.2.1 | At least one team lead designated as first aid point of contact during office hours.
+clause: 7.2.2 | First aid kit minimum: adhesive bandages | sterile gauze | antiseptic | scissors and tweezers | gloves | instant cold pack | paracetamol | emergency contact card.
+clause: 7.2.3 | First aid kit inspected and restocked on first working day of each month.
+clause: 7.2.4 | Medical attention beyond basic first aid: team lead contacts emergency services immediately and notifies founder within 30 minutes.
+clause: 7.2.5 | Any first aid incident recorded in admin dashboard within 24 hours.
+
+7.3 MENTAL HEALTH AND WELLBEING
+clause: 7.3.1 | Mental health recognised as equally important as physical health.
+clause: 7.3.2 | Principles: No-shame sick days (mental health sick days recorded as sick leave no reason required) | Open door (approach team lead or founder any time) | Workload awareness (team leads monitor and flag burnout) | No retaliation (wellbeing concern raised will not be penalised).
+clause: 7.3.3 | Absence more than 3 consecutive days for mental health: supportive check-in call before return. Support not scrutiny.
+clause: 7.3.4 | Team lead concerned about team member wellbeing raises with founder within 24 hours.
+clause: 7.3.5 | No formal EAP currently. Founder personally supports finding external resources if needed.
+
+7.4 WORKSTATION AND ERGONOMICS
+clause: 7.4.1 | Company provides suitable seating desk space and lighting for all office workers.
+clause: 7.4.2 | Extended screen time: encouraged to take 5-minute break every hour.
+clause: 7.4.3 | Interns BYOL: device must be in safe working condition. Hazards reported to team lead.
+clause: 7.4.4 | Remote workers responsible for safe adequately lit workspace.
+
+7.5 WORKING HOURS AND BURNOUT PREVENTION
+clause: 7.5.1 | Company does not expect or encourage consistently working beyond official hours.
+clause: 7.5.2 | Team leads set realistic workloads. Consistent overtime signals workload review not team member criticism.
+clause: 7.5.3 | Admin dashboard tracks daily login/logout. Consistent logout beyond 9:00 PM IST flagged to team lead and founder for workload review.
+clause: 7.5.4 | Team members not expected to respond outside office hours except on approved project deadline. Urgent out-of-hours contact via founder only.
+clause: 7.5.5 | Founder leads by example. Will not message team outside office hours for non-urgent matters.
+
+7.6 ACCIDENT AND INCIDENT REPORTING
+clause: 7.6.1 | All workplace accidents near misses and incidents reported to team lead on day they occur.
+clause: 7.6.2 | Team lead logs incident in dashboard within 24 hours.
+clause: 7.6.3 | Incident report captures: date and time | location | person involved | description | injury or damage | action taken | preventive action.
+clause: 7.6.4 | Founder reviews all incident reports within 48 hours.
+clause: 7.6.5 | Incident records retained minimum 3 years.
+
+7.7 SUBSTANCE AND ALCOHOL POLICY
+clause: 7.7.1 | No alcohol or controlled substances in office or during working hours including client visits and company events.
+clause: 7.7.2 | Visibly impaired team member asked to leave for the day. Absence recorded as unpaid. Conduct record created.
+clause: 7.7.3 | Substance-related personal difficulties: encouraged to speak privately with founder. Support offered without prejudice.
+
+7.8 GLOSSARY — SECTION 7
+First Aid Point of Contact: designated team lead responsible for basic first aid during office hours
+Near Miss: incident that did not result in injury but had potential to
+EAP: Employee Assistance Programme — external professional support service
+Burnout: physical or mental exhaustion caused by prolonged stress or overwork
+No-shame Sick Day: mental health sick day requiring no explanation beyond recording as sick leave
+Workload Review: conversation triggered when team member consistently works beyond official hours
+Late Logout Flag: automatic system record when team member logs out after 9:00 PM IST
+
+SECTION 8 — GRIEVANCE AND DISCIPLINARY PROCESS
+
+8.1 GRIEVANCE PROCESS
+clause: 8.1.1 | Grievance: formal concern raised by team member about working conditions treatment management decisions or unfair treatment.
+clause: 8.1.2 | Informal resolution attempted first.
+clause: 8.1.3 | Formal grievance submitted through admin dashboard including: clear description | dates | supporting evidence | desired outcome.
+
+**Stage 1 — Team Lead Review**
+clause: 8.1.5 | Team lead acknowledges within 48 hours.
+clause: 8.1.6 | Investigation and meeting within 5 working days.
+clause: 8.1.7 | Written decision within 3 working days of meeting.
+clause: 8.1.8 | If grievance against team lead — skip to Stage 2.
+
+**Stage 2 — Founder Review**
+clause: 8.1.9 | Escalate within 5 working days of Stage 1 decision.
+clause: 8.1.10 | Founder acknowledges within 48 hours. Investigates within 7 working days.
+clause: 8.1.11 | Written decision within 5 working days. This decision is final at internal level.
+
+**Stage 3 — External Mediation**
+clause: 8.1.12 | Request within 10 working days of Stage 2 decision.
+clause: 8.1.13 | Voluntary process. Cost shared equally unless company found unreasonable.
+clause: 8.1.14 | Final stage of grievance process.
+
+8.2 DISCIPLINARY PROCESS
+
+**Step 1 — Verbal Warning**
+clause: 8.2.3 | Given for first or minor breach.
+clause: 8.2.4 | Delivered by team lead in private. Documented in dashboard within 24 hours.
+clause: 8.2.5 | Remains on record for 3 months. Marked spent after 3 months with no recurrence.
+
+**Step 2 — Written Warning**
+clause: 8.2.7 | Issued when verbal warning unresolved, second breach within 3 months, or moderate severity breach.
+clause: 8.2.8 | Team lead prepares via dashboard: specific behaviour | previous warning reference | expected improvement | consequence.
+clause: 8.2.9 | Reviewed and approved by founder before issuing.
+clause: 8.2.10 | Team member acknowledges within 3 working days.
+clause: 8.2.11 | Remains on record 6 months. Marked spent after 6 months with no recurrence.
+
+**Step 3 — Termination**
+clause: 8.2.13 | When written warning unresolved, third breach, or gross misconduct.
+clause: 8.2.14 | With notice for persistent pattern or underperformance per Section 9.
+clause: 8.2.15 | Without notice (summary dismissal) for gross misconduct only.
+clause: 8.2.16 | Founder conducts final review meeting before decision. Team member may bring support person.
+
+8.3 GROSS MISCONDUCT
+clause: 8.3.1 | Serious breach that fundamentally breaks trust. May result in immediate termination without notice.
+clause: 8.3.2 | Categories: data and security breaches | IP theft | confidentiality breach | fraud | harassment | substance | moonlighting with direct competitor | deliberate insubordination.
+clause: 8.3.3 | Process: suspension with pay same day → investigation within 5 working days → hearing within 3 working days → decision within 2 working days.
+
+8.4 APPEALS
+clause: 8.4.1 | Appeal submitted within 5 working days of receiving decision.
+clause: 8.4.2 | Submitted in writing via dashboard stating grounds for appeal.
+clause: 8.4.3 | Team lead decisions: heard by founder. Founder decisions: independent external reviewer.
+clause: 8.4.5 | Appeal decision within 10 working days. Final.
+
+8.5 PROTECTION FROM RETALIATION
+clause: 8.5.1 | No team member penalised for raising grievance reporting concern or appealing in good faith.
+clause: 8.5.2 | Retaliation against someone who raised a concern is itself a disciplinary matter and may be gross misconduct.
+clause: 8.5.3 | Believed retaliation: raise new grievance immediately under clause 8.1.
+
+8.6 HR AI REMINDER SCHEDULE
+Grievance submitted → team lead acknowledge within 48 hours. Schedule meeting within 5 working days.
+Verbal warning issued → monitor for recurrence. Expires in 3 months.
+Second breach within verbal warning period → proceed to written warning immediately.
+Written warning approval pending → founder review within 48 hours.
+Gross misconduct flag → suspend same day. Investigation due within 5 working days.
+Appeal submitted → decision required within 10 working days.
+
+8.7 GLOSSARY — SECTION 8
+Grievance: formal concern raised by team member
+Disciplinary Process: structured company response to conduct or performance breach
+Verbal Warning: first-step disciplinary record expiring after 3 months
+Written Warning: formal documented warning expiring after 6 months
+Gross Misconduct: serious breach potentially resulting in immediate termination
+Summary Dismissal: immediate termination without notice following confirmed gross misconduct
+Suspension: temporary removal with pay during investigation
+Spent Warning: expired due to no further issues within active period
+Support Person: colleague brought to disciplinary or grievance meeting
+External Mediation: independent third-party dispute resolution
+
+SECTION 9 — TERMINATION AND OFFBOARDING
+
+9.1 NOTICE PERIODS
+clause: 9.1.1 | Notice periods:
+Full-time staff probation: 2 weeks by employee, 2 weeks by company
+Full-time staff confirmed: 1 month by employee, 3 months by company
+Intern: 2 weeks both ways
+clause: 9.1.2 | Notice submitted in writing through admin dashboard.
+clause: 9.1.3 | Notice period begins working day after written notice submitted and acknowledged.
+clause: 9.1.4 | Team member continues working normally and participates in handover during notice period.
+clause: 9.1.5 | Company may place on garden leave during notice period. All obligations continue.
+clause: 9.1.6 | Payment in lieu of notice may be offered at founder's discretion.
+
+9.2 RESIGNATION
+clause: 9.2.1 | Written resignation submitted through admin dashboard.
+clause: 9.2.2 | System notifies team lead and founder immediately.
+clause: 9.2.3 | Team lead acknowledges within 48 hours and confirms last working day.
+clause: 9.2.4 | Resignation cannot be retracted after notice period begins without founder written agreement.
+
+9.3 DISMISSAL
+clause: 9.3.1 | Dismissal with notice follows Section 8 disciplinary process.
+clause: 9.3.2 | Summary dismissal without notice for confirmed gross misconduct only.
+clause: 9.3.3 | Founder issues written termination letter via dashboard on day of communication.
+clause: 9.3.4 | Termination letter includes: reason | effective date | final pay details | offboarding process | appeal right if applicable.
+
+9.4 END OF INTERNSHIP
+clause: 9.4.1 | Intern agreements have defined end date agreed at start.
+clause: 9.4.2 | System sends reminder 4 weeks before end date.
+clause: 9.4.3 | Final review conducted within 2 weeks of end date per clause 6.3.4.
+clause: 9.4.4 | Conversion decision communicated at least 1 week before end date.
+clause: 9.4.5 | Not converted: written feedback within 3 working days. Kondamaal completion record within 5 working days of last day.
+clause: 9.4.6 | Converted: new full-time agreement issued within 5 working days of acceptance.
+
+9.5 REDUNDANCY
+clause: 9.5.1 | Redundancy when role no longer required. Not reflection of performance.
+clause: 9.5.2 | Founder explores all alternatives before redundancy decision.
+clause: 9.5.3 | Redundancy payment: under 1 year none | 1 to 3 years 1 week per year | over 3 years 2 weeks per year.
+clause: 9.5.4 | Redundancy communicated in person before written notice.
+clause: 9.5.5 | Positive reference letter and LinkedIn recommendation from founder within 5 working days of last day.
+
+9.6 OFFBOARDING CHECKLIST
+clause: 9.6.1 | Every departure triggers offboarding checklist in admin dashboard.
+clause: 9.6.2 | Final payment not released until all mandatory checklist items complete.
+clause: 9.6.3 | Checklist items: handover document uploaded (3 days before last day) | active tasks reassigned | client access revoked | n8n access revoked | Google Workspace suspended | Bitwarden revoked | dashboard access revoked | equipment returned | personal device data deletion confirmed | Kondamaal record issued (interns) | final payslip generated | leave payout approved | reference letter | exit interview.
+clause: 9.6.4 | Items 3 to 7 (all system access) revoked simultaneously on last day.
+clause: 9.6.5 | Gross misconduct summary dismissal: access revoked immediately on day of suspension.
+
+9.7 EXIT INTERVIEW
+clause: 9.7.1 | Offered to every departing team member. Not mandatory but strongly encouraged.
+clause: 9.7.2 | Conducted by founder for full-time staff. Team lead for interns.
+clause: 9.7.3 | Covers: reason for leaving | overall experience | what company does well | improvement areas | unresolved concerns.
+clause: 9.7.4 | Responses recorded in dashboard and reviewed by founder to improve working environment.
+
+9.8 FINAL PAY
+clause: 9.8.1 | Final pay includes: salary to last working day (pro-rated if partial month) | accrued unused annual leave at daily rate | outstanding approved expense claims | approved unpaid bonuses | minus deductions for unreturned equipment.
+clause: 9.8.2 | Final pay processed within 5 working days of last working day.
+clause: 9.8.3 | Gross misconduct: company may withhold beyond statutory minimum pending loss claim resolution.
+clause: 9.8.4 | Final payslip sent to personal email (company email will have been suspended).
+
+9.9 POST-EMPLOYMENT OBLIGATIONS
+clause: 9.9.1 | Ongoing obligations after leaving:
+Client data confidentiality: indefinite
+Company IP and workflows confidentiality: indefinite
+Non-disclosure of pricing and commercial terms: 2 years
+Personal device data deletion: last day
+No solicitation of Automaitee clients: 12 months
+No solicitation of Automaitee team members: 12 months
+clause: 9.9.2 | Breach may result in legal action.
+
+9.10 GLOSSARY — SECTION 9
+Garden Leave: notice period served away from work with pay
+Payment in Lieu: payment instead of serving notice period
+Summary Dismissal: immediate termination for confirmed gross misconduct
+Redundancy: termination because role no longer needed
+Offboarding Checklist: structured completion tasks before final pay released
+Access Revocation: removing all system and tool access on or before last working day
+Post-employment Obligations: duties continuing after employment ends
+No-solicitation: prohibition on approaching former colleagues or clients
+Exit Interview: voluntary end-of-employment feedback conversation
+Kondamaal Completion Record: formal record issued to interns at end of internship
+
+SECTION 10 — VERSION HISTORY AND DOCUMENT CONTROL
+
+10.1 DOCUMENT IDENTITY
+document_title: Automaitee Digital HR Policy
+document_owner: Kesavaram Sundararaj (Founder)
+current_version: 1.0
+effective_date: June 2026
+review_cycle: every_6_months
+storage_location: Admin Dashboard HR Policy Module
+format: RAG-optimised structured plain English
+language: English
+
+10.2 UPDATE PROCESS
+clause: 10.2.3 | Minor updates: version increments by 0.1
+clause: 10.2.4 | Major updates: version increments by 1.0
+clause: 10.2.5 | Emergency updates: published immediately flagged as emergency
+
+10.3 TEAM MEMBER ACKNOWLEDGEMENT
+clause: 10.3.1 | Every team member acknowledges on first day and within 7 days of any update.
+clause: 10.3.2 | Acknowledgement logged in admin dashboard with name version and timestamp.
+clause: 10.3.3 | Non-acknowledgement after 7 days: system sends reminder.
+clause: 10.3.4 | Non-acknowledgement after 3 more days: system notifies team lead.
+
+10.4 VERSION HISTORY
+Version 1.0 | June 2026 | Major | Kesavaram Sundararaj | Initial policy published. All 10 sections.
+
+10.5 RAG QUERY RESOLUTION PRIORITY
+1. Current version of HR Policy — all standard HR queries
+2. Role-specific clause (check clause 1.2.2) — role-specific queries
+3. Jurisdiction-specific clause (check clause 1.4) — legal entitlement queries
+4. Version history — queries about policy changes
+5. Escalate to founder — policy silent or ambiguous
+
+10.6 AI RESPONSE WHEN POLICY IS SILENT
+"This query is not clearly covered in the current HR Policy (Version 1.0, effective June 2026). Please raise it with the founder directly. Policy clause 1.0.3 states that when the policy is silent, the applicable law of the jurisdiction governs."
+
+END OF HR POLICY RAG DOCUMENT
+Total sections: 10 | Total clauses: 180+ | Version: 1.0

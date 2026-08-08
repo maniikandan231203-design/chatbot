@@ -1,0 +1,38 @@
+SECTION 100 — CANDIDATE RESUME MANIKANDAN P
+
+100.0 CONTACT INFORMATION
+clause: 100.0.1 | Candidate Name: Manikandan P
+clause: 100.0.2 | Contact Phone: 9361409029
+clause: 100.0.3 | Contact Email: rohitmani9361@gmail.com
+clause: 100.0.4 | LinkedIn Profile: https://www.linkedin.com/in/mp-08b4a1281?utm_source=share&utm_camp
+clause: 100.0.5 | Address: 159, Mariyamman kovil street, Srivilliputhur, Virudhunagar district - 626125
+
+100.1 OBJECTIVE
+clause: 100.1.1 | I seek challenging opportunities where I can fully use my skills for the success of the organization.
+
+100.2 EDUCATION
+clause: 100.2.1 | Qualification: M.C.A. (Master of Computer Applications) from Ayya Nadar Janaki Ammal College, Sivakasi, Madurai Kamaraj University. Year of passing: 2024-2026. Percentage/CGPA: 7.84 CGPA (Upto 3rd Semester).
+clause: 100.2.2 | Qualification: B.C.A. (Bachelor of Computer Applications) from Ayya Nadar Janaki Ammal College, Sivakasi, Madurai Kamaraj University. Year of passing: 2021-2024. Percentage/CGPA: 7.16 CGPA.
+clause: 100.2.3 | Qualification: HSC from Thiyagaraja Higher Secondary School, Srivilliputtur, State Board. Year of passing: 2021. Percentage/CGPA: 88.67%.
+clause: 100.2.4 | Qualification: SSLC from Thiyagaraja Higher Secondary School, Srivilliputtur, State Board. Year of passing: 2019. Percentage/CGPA: 83.8%.
+
+100.3 AREA OF INTEREST
+clause: 100.3.1 | Area of Interest: Full Stack Development
+clause: 100.3.2 | Area of Interest: Problem Solving
+
+100.4 TECHNICAL SKILLS
+clause: 100.4.1 | Technical Skills - Web Designing Languages: HTML, CSS, JavaScript, Angular.
+clause: 100.4.2 | Technical Skills - Programming Languages: C, Java.
+clause: 100.4.3 | Technical Skills - Database: MySQL.
+
+100.5 SOFT SKILLS
+clause: 100.5.1 | Soft Skills: Team work, Communication, Dependable and Responsible, Problem Solving and Decision Making.
+
+100.6 PROJECTS
+clause: 100.6.1 | Project 1: Ordering dress and know about our price and special deals.
+clause: 100.6.2 | Project 2: Dynamic Form Builder with Hierarchy.
+
+100.7 PERSONAL DETAILS AND HOBBIES
+clause: 100.7.1 | Personal Details: Date of Birth: 23/12/2003, Marital Status: Single, Nationality: Indian, Gender: Male, Languages: Tamil & English.
+clause: 100.7.2 | Hobbies: Swimming, Editing.
+clause: 100.7.3 | Declaration: I hereby declare that all the information given above is true and correct to the best of my Knowledge. Place: Srivilliputhur. Date: 06.05.2026.
