@@ -19,4 +19,5 @@ module.exports = {
   EMBEDDING_DIMENSION: Number(process.env.EMBEDDING_DIMENSION || '1024'),
   PINECONE_API_KEY: process.env.PINECONE_API_KEY,
   PINECONE_INDEX: process.env.PINECONE_INDEX,
+  ALLOWED_ORIGINS: process.env.ALLOWED_ORIGINS || '*'
 };

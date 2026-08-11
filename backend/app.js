@@ -2,11 +2,15 @@ const express = require('express');
 const cors = require('cors');
 const apiRoutes = require('./routes/api');
 const errorHandler = require('./middleware/errorHandler');
+const config = require('./config/environment');
 
 const app = express();
 
 // Configure CORS to allow React frontend connection
-app.use(cors());
+const allowedOrigins = config.ALLOWED_ORIGINS === '*' ? '*' : config.ALLOWED_ORIGINS.split(',');
+app.use(cors({
+  origin: allowedOrigins
+}));
 
 // Parse JSON request bodies
 app.use(express.json());

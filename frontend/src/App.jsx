@@ -9,7 +9,7 @@ function App() {
   const [dbStatus, setDbStatus] = useState({ checked: false, online: false, indexed: false });
   const messagesEndRef = useRef(null);
 
-  const API_BASE = 'http://localhost:5000/api';
+  const API_BASE = import.meta.env.VITE_API_BASE || 'http://localhost:5000/api';
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
